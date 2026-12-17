@@ -65,7 +65,7 @@
         }
 
         /**
-         * Fungsi untuk memfilter daftar UMKM berdasarkan input pencarian.
+         * Fungsi untuk memfilter daftar UMKM berdasarkan input.
          */
         function filterUmkm() {
             const query = searchInput.value.toLowerCase().trim();
