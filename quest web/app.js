@@ -1,4 +1,4 @@
-        // Data UMKM 
+        // Data array UMKM 
         const umkmData = [
             { id: 1, name: 'Kopi Nusantara', category: 'Kuliner & Minuman', description: 'Biji kopi single origin terbaik dari pegunungan Jawa.', location: 'Ngadiluwih', rating: 5, imageUrl: 'https://placehold.co/400x300/FACC15/000?text=Kopi' },
             { id: 2, name: 'Batik Tulis Tradisional', category: 'Fesyen & Aksesori', description: 'Kain batik tulis premium dengan motif klasik kontemporer.', location: 'Pagu', rating: 4, imageUrl: 'https://placehold.co/400x300/FB7185/000?text=Batik' },
