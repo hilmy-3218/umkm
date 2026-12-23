@@ -17,7 +17,6 @@
 
         /**
          * Fungsi untuk menghasilkan HTML kartu UMKM.
-         * @param {Object
          * @returns {string} - String HTML untuk kartu UMKM.
          */
         function createUmkmCard(umkm) {
