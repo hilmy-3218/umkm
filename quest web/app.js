@@ -81,7 +81,7 @@
 
         /**
          * Fungsi untuk memfilter daftar UMKM berdasarkan kategori yang dipilih.
-         * @param {string} selectedCategory - Kategori yang dipilih (misal: "Kuliner & Minuman").
+         Kategori yang dipilih (misal: "Kuliner & Minuman").
          */
         function filterByCategory(selectedCategory) {
             let filteredData;
