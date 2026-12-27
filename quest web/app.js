@@ -128,7 +128,7 @@
                 });
             });
 
-            // Tambahkan smooth scrolling untuk semua link anchor
+            // Tambahkan smooth scrolling untuk semua link 
             document.querySelectorAll('a[href^="#"]').forEach(anchor => {
                 anchor.addEventListener('click', function (e) {
                     e.preventDefault();
