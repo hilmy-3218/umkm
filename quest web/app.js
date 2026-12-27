@@ -16,7 +16,6 @@
         const categoryCards = document.querySelectorAll('.category-card'); // Mengambil semua elemen kartu kategori
 
         /**
-         * Fungsi untuk menghasilkan HTML kartu UMKM.
          * @returns {string} : String HTML untuk kartu UMKM.
          */
         function createUmkmCard(umkm) {
