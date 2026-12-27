@@ -17,7 +17,7 @@
 
         /**
          * Fungsi untuk menghasilkan HTML kartu UMKM.
-         * @returns {string} - String HTML untuk kartu UMKM.
+         * @returns {string} : String HTML untuk kartu UMKM.
          */
         function createUmkmCard(umkm) {
             // Membuat ikon bintang berdasarkan rating
